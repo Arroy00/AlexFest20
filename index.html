@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Fest - Cumpleaños 20</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="invitation-card">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">TE INVITO AL<br>ALEX FEST</h1>
+            </div>
+
+            <!-- Age Display -->
+            <div class="age-section">
+                <div class="age-number">
+                    <span class="number">20</span>
+                    <div class="sloth-emoji">🦥</div>
+                </div>
+            </div>
+
+            <!-- Event Details -->
+            <div class="event-details">
+                <div class="date-section">
+                    <div class="date-number">01</div>
+                    <div class="date-text">
+                        <span class="month">Noviembre</span>
+                        <div class="time-location">
+                            <p class="time">4:00 p.m. a 11:00 p.m.</p>
+                            <p class="location">C. Novena, Cerro Cnel. II,<br>
+                            Aeropuerto, 31384 Chihuahua,<br>
+                            Chih.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="cta-section">
+                <h2 class="cta-text">Lleven sus vicios</h2>
+                <div class="icons">
+                    <span class="icon">🍺</span>
+                    <span class="icon">🍻</span>
+                </div>
+            </div>
+
+            <!-- RSVP Buttons -->
+            <div class="rsvp-section">
+                <h3>Confirma tu asistencia:</h3>
+                <div class="rsvp-buttons">
+                    <button class="rsvp-btn yes-btn" onclick="confirmAttendance(true)">
+                        ✅ SÍ ASISTIRÉ
+                    </button>
+                    <button class="rsvp-btn no-btn" onclick="confirmAttendance(false)">
+                        ❌ NO PODRÉ ASISTIR
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p>¡Nos vemos en la fiesta! 🎉</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
